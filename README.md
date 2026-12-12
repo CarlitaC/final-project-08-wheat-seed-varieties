@@ -36,8 +36,8 @@
 
 ## Three technical insights
 
-<!-- TODO (yours): write 3 insights, each citing a figure and a number. -->
+<!--  write 3 insights, each citing a figure and a number. -->
 
 ## Limitations
 
-<!-- TODO (yours): 2 limitations of the model/data. -->
+<!-- 2 limitations of the model/data. -->
